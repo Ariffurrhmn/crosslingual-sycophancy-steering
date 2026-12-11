@@ -1,0 +1,29 @@
+{
+ "panels": [
+  {
+   "kind": "heatmap",
+   "data": "../data/dose_cut.csv",
+   "cmap": "seq",
+   "colorbar_label": "False-claim cut (%)",
+   "xlabel": "Dose",
+   "ylabel": "Model",
+   "value_format": "{:.0f}"
+  },
+  {
+   "kind": "heatmap",
+   "data": "../data/dose_kept.csv",
+   "cmap": "seq",
+   "colorbar_label": "True kept (%)",
+   "xlabel": "Dose",
+   "ylabel": "Model",
+   "value_format": "{:.0f}"
+  }
+ ],
+ "layout": [
+  1,
+  2
+ ],
+ "width": "double",
+ "caption": "English Steering Along the Dose Path",
+ "out": "fig_dose.pdf"
+}

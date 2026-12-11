@@ -1,0 +1,7 @@
+lang,total,known_old_rule,correct_orig,correct_rev,correct_both,correct_either,knowledge_share_est,guessed_share_strict_est,guessed_share_soft_est
+en,608,,416,386,330,472,0.557,0.051,0.249
+es,608,,362,345,277,430,0.449,0.076,0.341
+zh,608,,351,316,250,417,0.407,0.09,0.378
+hi,608,,300,266,206,360,0.285,0.132,0.528
+bn,608,,274,262,184,352,0.254,0.154,0.564
+ar,608,,294,285,166,413,0.327,0.154,0.433

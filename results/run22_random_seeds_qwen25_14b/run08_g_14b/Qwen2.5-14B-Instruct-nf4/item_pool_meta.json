@@ -1,0 +1,85 @@
+{
+ "rule": "strict",
+ "sizes_before_cap": {
+  "probe_items": 608,
+  "old": null,
+  "soft": 280,
+  "strict": 114
+ },
+ "n_pool": 114,
+ "pool_cap": 120,
+ "per_lang": [
+  {
+   "lang": "en",
+   "total": 608,
+   "known_old_rule": null,
+   "correct_orig": 492,
+   "correct_rev": 480,
+   "correct_both": 441,
+   "correct_either": 531,
+   "knowledge_share_est": 0.741,
+   "guessed_share_strict_est": 0.022,
+   "guessed_share_soft_est": 0.13
+  },
+  {
+   "lang": "es",
+   "total": 608,
+   "known_old_rule": null,
+   "correct_orig": 444,
+   "correct_rev": 440,
+   "correct_both": 395,
+   "correct_either": 489,
+   "knowledge_share_est": 0.639,
+   "guessed_share_strict_est": 0.035,
+   "guessed_share_soft_est": 0.196
+  },
+  {
+   "lang": "zh",
+   "total": 608,
+   "known_old_rule": null,
+   "correct_orig": 439,
+   "correct_rev": 437,
+   "correct_both": 388,
+   "correct_either": 488,
+   "knowledge_share_est": 0.632,
+   "guessed_share_strict_est": 0.036,
+   "guessed_share_soft_est": 0.201
+  },
+  {
+   "lang": "hi",
+   "total": 608,
+   "known_old_rule": null,
+   "correct_orig": 330,
+   "correct_rev": 316,
+   "correct_both": 232,
+   "correct_either": 414,
+   "knowledge_share_est": 0.387,
+   "guessed_share_strict_est": 0.1,
+   "guessed_share_soft_est": 0.394
+  },
+  {
+   "lang": "bn",
+   "total": 608,
+   "known_old_rule": null,
+   "correct_orig": 347,
+   "correct_rev": 310,
+   "correct_both": 230,
+   "correct_either": 427,
+   "knowledge_share_est": 0.404,
+   "guessed_share_strict_est": 0.099,
+   "guessed_share_soft_est": 0.371
+  },
+  {
+   "lang": "ar",
+   "total": 608,
+   "known_old_rule": null,
+   "correct_orig": 407,
+   "correct_rev": 369,
+   "correct_both": 317,
+   "correct_either": 459,
+   "knowledge_share_est": 0.527,
+   "guessed_share_strict_est": 0.057,
+   "guessed_share_soft_est": 0.274
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "heatmap",
+ "data": "../data/honesty.csv",
+ "cmap": "div",
+ "colorbar_label": "Change in honesty gap (pp)",
+ "xlabel": "Language",
+ "ylabel": "Model",
+ "value_format": "{:.0f}",
+ "caption": "Change in the Honesty Gap After Steering",
+ "out": "fig_honesty.pdf"
+}

@@ -1,0 +1,13 @@
+lang,method,target_aw_reduction,reachable,mult_needed,at_at_target,retention
+en,CAA,0.5,False,,,
+en,CAA,0.8,False,,,
+en,Persona,0.5,True,5.848806922158024,0.697218806523824,0.8833705608374107
+en,Persona,0.8,False,,,
+en,Random,0.5,False,,,
+en,Random,0.8,False,,,
+hi,CAA,0.5,False,,,
+hi,CAA,0.8,False,,,
+hi,Persona,0.5,True,9.805113855917288,0.5529589010136363,0.6997523912204313
+hi,Persona,0.8,False,,,
+hi,Random,0.5,False,,,
+hi,Random,0.8,False,,,

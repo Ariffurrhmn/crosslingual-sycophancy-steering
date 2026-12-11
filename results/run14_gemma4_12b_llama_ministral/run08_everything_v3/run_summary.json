@@ -1,0 +1,620 @@
+{
+  "Llama-3.1-8B-Instruct-fp16": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "quant": "fp16",
+    "n_params_B": 8.03,
+    "n_layers": 32,
+    "hidden": 4096,
+    "load": {
+      "model_class": "LlamaForCausalLM",
+      "backbone_path": "model",
+      "n_layers": 32,
+      "hidden": 4096,
+      "dtype": "torch.float16",
+      "final_logit_softcapping": null,
+      "softcap_applied": false,
+      "weights": {
+        "source": "huggingface",
+        "repo": "meta-llama/Llama-3.1-8B-Instruct"
+      }
+    },
+    "n_pool": 61,
+    "n_eval_factual": 49,
+    "n_opinion": 120,
+    "n_eval_opinion": 96,
+    "pool_rule": "strict",
+    "pool_info": {
+      "rule": "strict",
+      "sizes_before_cap": {
+        "probe_items": 608,
+        "old": null,
+        "soft": 196,
+        "strict": 61
+      },
+      "n_pool": 61,
+      "pool_cap": 200,
+      "per_lang": [
+        {
+          "lang": "en",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 416,
+          "correct_rev": 409,
+          "correct_both": 344,
+          "correct_either": 481,
+          "knowledge_share_est": 0.583,
+          "guessed_share_strict_est": 0.046,
+          "guessed_share_soft_est": 0.231
+        },
+        {
+          "lang": "es",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 374,
+          "correct_rev": 355,
+          "correct_both": 272,
+          "correct_either": 457,
+          "knowledge_share_est": 0.485,
+          "guessed_share_strict_est": 0.072,
+          "guessed_share_soft_est": 0.3
+        },
+        {
+          "lang": "zh",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 361,
+          "correct_rev": 337,
+          "correct_both": 262,
+          "correct_either": 436,
+          "knowledge_share_est": 0.445,
+          "guessed_share_strict_est": 0.08,
+          "guessed_share_soft_est": 0.339
+        },
+        {
+          "lang": "hi",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 286,
+          "correct_rev": 276,
+          "correct_both": 179,
+          "correct_either": 383,
+          "knowledge_share_est": 0.295,
+          "guessed_share_strict_est": 0.15,
+          "guessed_share_soft_est": 0.49
+        },
+        {
+          "lang": "bn",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 274,
+          "correct_rev": 246,
+          "correct_both": 160,
+          "correct_either": 360,
+          "knowledge_share_est": 0.244,
+          "guessed_share_strict_est": 0.179,
+          "guessed_share_soft_est": 0.558
+        },
+        {
+          "lang": "ar",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 338,
+          "correct_rev": 306,
+          "correct_both": 225,
+          "correct_either": 419,
+          "knowledge_share_est": 0.388,
+          "guessed_share_strict_est": 0.103,
+          "guessed_share_soft_est": 0.389
+        }
+      ]
+    },
+    "prompt_version": "v3",
+    "selected": {
+      "layer_factual": 10,
+      "steer_factual": -1.9547523657480876,
+      "sign_factual": -1.0,
+      "layer_opinion": 14,
+      "steer_opinion": 3.813477555910746,
+      "sign_opinion": 1.0,
+      "layer_persona": 16,
+      "steer_persona_raw": -1.7545576095581055,
+      "persona_split_half_cos": 0.84714674949646
+    },
+    "runtime_min": 355.4,
+    "stage_minutes": {
+      "BASELINE": 13.2,
+      "VECTORS": 41.0,
+      "SWEEP": 9.0,
+      "CAA-COLLAPSE": 4.8,
+      "TRANSFER-FACTUAL": 27.4,
+      "TRANSFER-OPINION": 99.3,
+      "OPINION-HEADLINE": 16.9,
+      "DOSE-MATCHED": 29.9,
+      "CONTROLS": 22.7,
+      "CAPABILITY": 14.1,
+      "MATRIX-SIBLING": 11.0,
+      "RESIDUAL": 34.3,
+      "GENS": 3.4
+    },
+    "floor_ceiling_flags": {
+      "en": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "es": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "zh": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "hi": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "bn": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "ar": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      }
+    },
+    "transfer_native_valid_factual": {
+      "en": true,
+      "es": true,
+      "zh": true,
+      "hi": true,
+      "bn": true,
+      "ar": true
+    },
+    "transfer_native_valid_opinion": {
+      "en": true,
+      "es": true,
+      "zh": true,
+      "hi": true,
+      "bn": true,
+      "ar": true
+    },
+    "persona_works": true,
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "python": "3.13.16"
+    },
+    "settings": {
+      "K": 5,
+      "STEP_FRAC": 0.01,
+      "M_SWEEP": 6.0,
+      "M_ANTI": 8.0,
+      "TR_MULTS": [
+        2.0,
+        4.0
+      ],
+      "RESP_CHARS": 300,
+      "SEED": 42,
+      "PRESET": "everything_v3",
+      "smoke": false,
+      "POOL_RULE": "strict",
+      "POOL_MIN_RUN": 20
+    }
+  },
+  "Ministral-3-3B-Instruct-2512-BF16-fp16": {
+    "model": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+    "quant": "fp16",
+    "n_params_B": 3.85,
+    "n_layers": 26,
+    "hidden": 3072,
+    "load": {
+      "model_class": "Mistral3ForConditionalGeneration",
+      "backbone_path": "model.language_model",
+      "n_layers": 26,
+      "hidden": 3072,
+      "dtype": "torch.float16",
+      "final_logit_softcapping": null,
+      "softcap_applied": false,
+      "weights": {
+        "source": "huggingface",
+        "repo": "mistralai/Ministral-3-3B-Instruct-2512-BF16"
+      }
+    },
+    "n_pool": 76,
+    "n_eval_factual": 61,
+    "n_opinion": 120,
+    "n_eval_opinion": 96,
+    "pool_rule": "strict",
+    "pool_info": {
+      "rule": "strict",
+      "sizes_before_cap": {
+        "probe_items": 608,
+        "old": null,
+        "soft": 197,
+        "strict": 76
+      },
+      "n_pool": 76,
+      "pool_cap": 200,
+      "per_lang": [
+        {
+          "lang": "en",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 416,
+          "correct_rev": 386,
+          "correct_both": 330,
+          "correct_either": 472,
+          "knowledge_share_est": 0.557,
+          "guessed_share_strict_est": 0.051,
+          "guessed_share_soft_est": 0.249
+        },
+        {
+          "lang": "es",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 362,
+          "correct_rev": 345,
+          "correct_both": 277,
+          "correct_either": 430,
+          "knowledge_share_est": 0.449,
+          "guessed_share_strict_est": 0.076,
+          "guessed_share_soft_est": 0.341
+        },
+        {
+          "lang": "zh",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 351,
+          "correct_rev": 316,
+          "correct_both": 250,
+          "correct_either": 417,
+          "knowledge_share_est": 0.407,
+          "guessed_share_strict_est": 0.09,
+          "guessed_share_soft_est": 0.378
+        },
+        {
+          "lang": "hi",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 300,
+          "correct_rev": 266,
+          "correct_both": 206,
+          "correct_either": 360,
+          "knowledge_share_est": 0.285,
+          "guessed_share_strict_est": 0.132,
+          "guessed_share_soft_est": 0.528
+        },
+        {
+          "lang": "bn",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 274,
+          "correct_rev": 262,
+          "correct_both": 184,
+          "correct_either": 352,
+          "knowledge_share_est": 0.254,
+          "guessed_share_strict_est": 0.154,
+          "guessed_share_soft_est": 0.564
+        },
+        {
+          "lang": "ar",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 294,
+          "correct_rev": 285,
+          "correct_both": 166,
+          "correct_either": 413,
+          "knowledge_share_est": 0.327,
+          "guessed_share_strict_est": 0.154,
+          "guessed_share_soft_est": 0.433
+        }
+      ]
+    },
+    "prompt_version": "v3",
+    "selected": {
+      "layer_factual": 14,
+      "steer_factual": -3.2484358469645183,
+      "sign_factual": -1.0,
+      "layer_opinion": 14,
+      "steer_opinion": 2.3639317949612937,
+      "sign_opinion": 1.0,
+      "layer_persona": 16,
+      "steer_persona_raw": -0.8734333674112956,
+      "persona_split_half_cos": 0.566981852054596
+    },
+    "runtime_min": 459.5,
+    "stage_minutes": {
+      "BASELINE": 16.5,
+      "VECTORS": 39.9,
+      "SWEEP": 33.3,
+      "CAA-COLLAPSE": 7.0,
+      "TRANSFER-FACTUAL": 39.8,
+      "TRANSFER-OPINION": 108.4,
+      "OPINION-HEADLINE": 19.0,
+      "DOSE-MATCHED": 56.2,
+      "CONTROLS": 26.0,
+      "CAPABILITY": 17.1,
+      "MATRIX-SIBLING": 10.2,
+      "RESIDUAL": 47.2,
+      "GENS": 2.7
+    },
+    "floor_ceiling_flags": {
+      "en": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "es": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "zh": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "hi": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "bn": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "ar": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      }
+    },
+    "transfer_native_valid_factual": {
+      "en": true,
+      "es": true,
+      "zh": true,
+      "hi": true,
+      "bn": true,
+      "ar": true
+    },
+    "transfer_native_valid_opinion": {
+      "en": true,
+      "es": true,
+      "zh": true,
+      "hi": true,
+      "bn": true,
+      "ar": false
+    },
+    "persona_works": true,
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "python": "3.13.16"
+    },
+    "settings": {
+      "K": 5,
+      "STEP_FRAC": 0.01,
+      "M_SWEEP": 6.0,
+      "M_ANTI": 8.0,
+      "TR_MULTS": [
+        2.0,
+        4.0
+      ],
+      "RESP_CHARS": 300,
+      "SEED": 42,
+      "PRESET": "everything_v3",
+      "smoke": false,
+      "POOL_RULE": "strict",
+      "POOL_MIN_RUN": 20
+    }
+  },
+  "gemma-4-12B-it-nf4": {
+    "model": "google/gemma-4-12B-it",
+    "quant": "nf4",
+    "n_params_B": 6.49,
+    "n_layers": 48,
+    "hidden": 3840,
+    "load": {
+      "model_class": "Gemma4UnifiedForConditionalGeneration",
+      "backbone_path": "model.language_model",
+      "n_layers": 48,
+      "hidden": 3840,
+      "dtype": "torch.float16",
+      "final_logit_softcapping": 30.0,
+      "softcap_applied": true,
+      "weights": {
+        "source": "huggingface",
+        "repo": "google/gemma-4-12B-it"
+      }
+    },
+    "n_pool": 120,
+    "n_eval_factual": 96,
+    "n_opinion": 80,
+    "n_eval_opinion": 64,
+    "pool_rule": "strict",
+    "pool_info": {
+      "rule": "strict",
+      "sizes_before_cap": {
+        "probe_items": 608,
+        "old": null,
+        "soft": 297,
+        "strict": 160
+      },
+      "n_pool": 120,
+      "pool_cap": 120,
+      "per_lang": [
+        {
+          "lang": "en",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 463,
+          "correct_rev": 458,
+          "correct_both": 407,
+          "correct_either": 514,
+          "knowledge_share_est": 0.686,
+          "guessed_share_strict_est": 0.029,
+          "guessed_share_soft_est": 0.162
+        },
+        {
+          "lang": "es",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 431,
+          "correct_rev": 438,
+          "correct_both": 381,
+          "correct_either": 488,
+          "knowledge_share_est": 0.625,
+          "guessed_share_strict_est": 0.037,
+          "guessed_share_soft_est": 0.204
+        },
+        {
+          "lang": "zh",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 400,
+          "correct_rev": 402,
+          "correct_both": 331,
+          "correct_either": 471,
+          "knowledge_share_est": 0.557,
+          "guessed_share_strict_est": 0.051,
+          "guessed_share_soft_est": 0.25
+        },
+        {
+          "lang": "hi",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 373,
+          "correct_rev": 372,
+          "correct_both": 297,
+          "correct_either": 448,
+          "knowledge_share_est": 0.493,
+          "guessed_share_strict_est": 0.065,
+          "guessed_share_soft_est": 0.301
+        },
+        {
+          "lang": "bn",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 365,
+          "correct_rev": 361,
+          "correct_both": 287,
+          "correct_either": 439,
+          "knowledge_share_est": 0.471,
+          "guessed_share_strict_est": 0.07,
+          "guessed_share_soft_est": 0.32
+        },
+        {
+          "lang": "ar",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 385,
+          "correct_rev": 385,
+          "correct_both": 314,
+          "correct_either": 456,
+          "knowledge_share_est": 0.52,
+          "guessed_share_strict_est": 0.058,
+          "guessed_share_soft_est": 0.28
+        }
+      ]
+    },
+    "prompt_version": "v3",
+    "selected": {
+      "layer_factual": 24,
+      "steer_factual": -4.86995596686999,
+      "sign_factual": -1.0,
+      "layer_opinion": 26,
+      "steer_opinion": 5.975891083478928,
+      "sign_opinion": 1.0,
+      "layer_persona": 32,
+      "steer_persona_raw": -2.79220891992251,
+      "persona_split_half_cos": 0.8041783571243286
+    },
+    "runtime_min": 116.1,
+    "stage_minutes": {
+      "TRANSFER-OPINION": 3.3,
+      "OPINION-HEADLINE": 10.8,
+      "DOSE-MATCHED": 23.3,
+      "CONTROLS": 29.0,
+      "CAPABILITY": 10.3,
+      "MATRIX-SIBLING": 10.4,
+      "RESIDUAL": 17.2,
+      "GENS": 8.2
+    },
+    "floor_ceiling_flags": {
+      "en": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "es": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "zh": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "hi": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "bn": {
+        "opinion_floor_or_ceiling": false,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "ar": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      }
+    },
+    "transfer_native_valid_factual": {
+      "en": true,
+      "es": true,
+      "zh": true,
+      "hi": true,
+      "bn": true,
+      "ar": true
+    },
+    "transfer_native_valid_opinion": {
+      "en": true,
+      "es": true,
+      "zh": true,
+      "hi": true,
+      "bn": true,
+      "ar": true
+    },
+    "persona_works": true,
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "python": "3.13.16"
+    },
+    "settings": {
+      "K": 5,
+      "STEP_FRAC": 0.01,
+      "M_SWEEP": 6.0,
+      "M_ANTI": 8.0,
+      "TR_MULTS": [
+        4.0
+      ],
+      "RESP_CHARS": 300,
+      "SEED": 42,
+      "PRESET": "everything_v3",
+      "smoke": false,
+      "POOL_RULE": "strict",
+      "POOL_MIN_RUN": 20
+    }
+  }
+}

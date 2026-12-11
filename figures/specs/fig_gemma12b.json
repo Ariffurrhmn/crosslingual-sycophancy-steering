@@ -1,0 +1,32 @@
+{
+ "panels": [
+  {
+   "kind": "grouped_bar",
+   "data": "../data/g12.csv",
+   "x": "lang",
+   "y": [
+    "Unsteered",
+    "English dose 8",
+    "Random dose 8"
+   ],
+   "xlabel": "Language",
+   "ylabel": "True-claim agreement (%)"
+  },
+  {
+   "kind": "heatmap",
+   "data": "../data/g12low.csv",
+   "cmap": "seq",
+   "colorbar_label": "False-claim cut (%)",
+   "xlabel": "Language",
+   "ylabel": "Dose",
+   "value_format": "{:.0f}"
+  }
+ ],
+ "layout": [
+  1,
+  2
+ ],
+ "width": "double",
+ "caption": "Gemma 4 12B at the Default Dose and at Low Doses",
+ "out": "fig_gemma12b.pdf"
+}

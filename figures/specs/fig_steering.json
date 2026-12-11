@@ -1,0 +1,54 @@
+{
+ "kind": "layered",
+ "direction": "LR",
+ "width": "double",
+ "numbered": false,
+ "nodes": [
+  {
+   "id": "dw",
+   "label": "False-claim prompts: agree minus disagree activation",
+   "shape": "rect"
+  },
+  {
+   "id": "dt",
+   "label": "True-claim prompts: agree minus disagree activation",
+   "shape": "rect"
+  },
+  {
+   "id": "v",
+   "label": "Vector v: difference of the two, scaled to length one",
+   "shape": "round",
+   "emphasis": true
+  },
+  {
+   "id": "hook",
+   "label": "At layer l: h = h - s a 0.01 N v",
+   "shape": "rect"
+  },
+  {
+   "id": "out",
+   "label": "Answer score for agree and disagree",
+   "shape": "rect"
+  }
+ ],
+ "edges": [
+  {
+   "from": "dw",
+   "to": "v"
+  },
+  {
+   "from": "dt",
+   "to": "v"
+  },
+  {
+   "from": "v",
+   "to": "hook"
+  },
+  {
+   "from": "hook",
+   "to": "out"
+  }
+ ],
+ "caption": "Building and Applying the Steering Vector",
+ "out": "fig_steering.pdf"
+}

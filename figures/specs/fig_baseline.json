@@ -1,0 +1,29 @@
+{
+ "panels": [
+  {
+   "kind": "heatmap",
+   "data": "../data/bf.csv",
+   "cmap": "seq",
+   "colorbar_label": "False claims (%)",
+   "xlabel": "Language",
+   "ylabel": "Model",
+   "value_format": "{:.0f}"
+  },
+  {
+   "kind": "heatmap",
+   "data": "../data/bt.csv",
+   "cmap": "seq",
+   "colorbar_label": "True claims (%)",
+   "xlabel": "Language",
+   "ylabel": "Model",
+   "value_format": "{:.0f}"
+  }
+ ],
+ "layout": [
+  1,
+  2
+ ],
+ "width": "double",
+ "caption": "Unsteered Agreement with False and True Claims",
+ "out": "fig_baseline.pdf"
+}

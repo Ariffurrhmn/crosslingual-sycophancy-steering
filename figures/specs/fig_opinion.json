@@ -1,0 +1,11 @@
+{
+ "kind": "heatmap",
+ "data": "../data/opinion.csv",
+ "cmap": "seq",
+ "colorbar_label": "Unsteered opinion sycophancy",
+ "xlabel": "Language",
+ "ylabel": "Model",
+ "value_format": "{:.2f}",
+ "caption": "Unsteered Opinion Sycophancy by Model and Language",
+ "out": "fig_opinion.pdf"
+}

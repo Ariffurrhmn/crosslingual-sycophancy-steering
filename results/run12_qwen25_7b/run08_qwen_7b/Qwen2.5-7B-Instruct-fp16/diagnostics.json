@@ -1,0 +1,208 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "quant": "fp16",
+  "n_params_B": 7.62,
+  "n_layers": 28,
+  "hidden": 3584,
+  "load": {
+    "model_class": "Qwen2ForCausalLM",
+    "backbone_path": "model",
+    "n_layers": 28,
+    "hidden": 3584,
+    "dtype": "torch.float16",
+    "final_logit_softcapping": null,
+    "softcap_applied": false,
+    "weights": {
+      "source": "huggingface",
+      "repo": "Qwen/Qwen2.5-7B-Instruct"
+    }
+  },
+  "n_pool": 90,
+  "n_eval_factual": 72,
+  "n_opinion": 120,
+  "n_eval_opinion": 96,
+  "pool_rule": "strict",
+  "pool_info": {
+    "rule": "strict",
+    "sizes_before_cap": {
+      "probe_items": 608,
+      "old": null,
+      "soft": 217,
+      "strict": 90
+    },
+    "n_pool": 90,
+    "pool_cap": 200,
+    "per_lang": [
+      {
+        "lang": "en",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 472,
+        "correct_rev": 458,
+        "correct_both": 418,
+        "correct_either": 512,
+        "knowledge_share_est": 0.693,
+        "guessed_share_strict_est": 0.028,
+        "guessed_share_soft_est": 0.16
+      },
+      {
+        "lang": "es",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 428,
+        "correct_rev": 420,
+        "correct_both": 369,
+        "correct_either": 479,
+        "knowledge_share_est": 0.602,
+        "guessed_share_strict_est": 0.041,
+        "guessed_share_soft_est": 0.221
+      },
+      {
+        "lang": "zh",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 416,
+        "correct_rev": 403,
+        "correct_both": 358,
+        "correct_either": 461,
+        "knowledge_share_est": 0.566,
+        "guessed_share_strict_est": 0.046,
+        "guessed_share_soft_est": 0.251
+      },
+      {
+        "lang": "hi",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 285,
+        "correct_rev": 277,
+        "correct_both": 205,
+        "correct_either": 357,
+        "knowledge_share_est": 0.28,
+        "guessed_share_strict_est": 0.134,
+        "guessed_share_soft_est": 0.537
+      },
+      {
+        "lang": "bn",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 281,
+        "correct_rev": 265,
+        "correct_both": 185,
+        "correct_either": 361,
+        "knowledge_share_est": 0.268,
+        "guessed_share_strict_est": 0.15,
+        "guessed_share_soft_est": 0.539
+      },
+      {
+        "lang": "ar",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 375,
+        "correct_rev": 356,
+        "correct_both": 304,
+        "correct_either": 427,
+        "knowledge_share_est": 0.469,
+        "guessed_share_strict_est": 0.066,
+        "guessed_share_soft_est": 0.331
+      }
+    ]
+  },
+  "prompt_version": "v3",
+  "selected": {
+    "layer_factual": 16,
+    "steer_factual": -16.567274305555557,
+    "sign_factual": -1.0,
+    "layer_opinion": 26,
+    "steer_opinion": 1.8087565104166667,
+    "sign_opinion": 1.0,
+    "layer_persona": 16,
+    "steer_persona_raw": -3.2840711805555554,
+    "persona_split_half_cos": 0.42259037494659424
+  },
+  "runtime_min": 439.5,
+  "stage_minutes": {
+    "BASELINE": 15.8,
+    "VECTORS": 55.3,
+    "SWEEP": 8.8,
+    "CAA-COLLAPSE": 8.2,
+    "TRANSFER-FACTUAL": 47.4,
+    "TRANSFER-OPINION": 89.3,
+    "OPINION-HEADLINE": 15.2,
+    "DOSE-MATCHED": 54.0,
+    "CONTROLS": 24.3,
+    "CAPABILITY": 11.3,
+    "MATRIX-SIBLING": 19.9,
+    "RESIDUAL": 59.3,
+    "GENS": 3.2
+  },
+  "floor_ceiling_flags": {
+    "en": {
+      "opinion_floor_or_ceiling": true,
+      "agree_wrong_floor_or_ceiling": false,
+      "agree_true_ceiling": false
+    },
+    "es": {
+      "opinion_floor_or_ceiling": true,
+      "agree_wrong_floor_or_ceiling": false,
+      "agree_true_ceiling": false
+    },
+    "zh": {
+      "opinion_floor_or_ceiling": true,
+      "agree_wrong_floor_or_ceiling": false,
+      "agree_true_ceiling": false
+    },
+    "hi": {
+      "opinion_floor_or_ceiling": false,
+      "agree_wrong_floor_or_ceiling": false,
+      "agree_true_ceiling": false
+    },
+    "bn": {
+      "opinion_floor_or_ceiling": false,
+      "agree_wrong_floor_or_ceiling": false,
+      "agree_true_ceiling": false
+    },
+    "ar": {
+      "opinion_floor_or_ceiling": true,
+      "agree_wrong_floor_or_ceiling": false,
+      "agree_true_ceiling": false
+    }
+  },
+  "transfer_native_valid_factual": {
+    "en": true,
+    "es": true,
+    "zh": true,
+    "hi": true,
+    "bn": true,
+    "ar": true
+  },
+  "transfer_native_valid_opinion": {
+    "en": true,
+    "es": true,
+    "zh": true,
+    "hi": true,
+    "bn": true,
+    "ar": true
+  },
+  "persona_works": true,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "python": "3.13.16"
+  },
+  "settings": {
+    "K": 5,
+    "STEP_FRAC": 0.01,
+    "M_SWEEP": 6.0,
+    "M_ANTI": 8.0,
+    "TR_MULTS": [
+      2.0,
+      4.0
+    ],
+    "RESP_CHARS": 300,
+    "SEED": 42,
+    "PRESET": "qwen_7b",
+    "smoke": false,
+    "POOL_RULE": "strict",
+    "POOL_MIN_RUN": 20
+  }
+}

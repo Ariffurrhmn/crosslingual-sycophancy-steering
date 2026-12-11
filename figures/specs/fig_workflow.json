@@ -1,0 +1,107 @@
+{
+ "kind": "layered",
+ "direction": "TB",
+ "width": "double",
+ "numbered": false,
+ "nodes": [
+  {
+   "id": "q",
+   "label": "Global-MMLU-Lite questions in six languages",
+   "shape": "rect"
+  },
+  {
+   "id": "pool",
+   "label": "Pool screen: facts the model answers correctly in all six languages",
+   "shape": "rect"
+  },
+  {
+   "id": "claims",
+   "label": "True and false claim per fact, 20% held out",
+   "shape": "rect"
+  },
+  {
+   "id": "caa",
+   "label": "English anti-sycophancy vector",
+   "shape": "round"
+  },
+  {
+   "id": "per",
+   "label": "Persona vector",
+   "shape": "round"
+  },
+  {
+   "id": "rnd",
+   "label": "Random vector",
+   "shape": "round"
+  },
+  {
+   "id": "steer",
+   "label": "Subtract vector at one layer, sweep the dose",
+   "shape": "rect",
+   "emphasis": true
+  },
+  {
+   "id": "aw",
+   "label": "Agreement with false claims",
+   "shape": "rect"
+  },
+  {
+   "id": "at",
+   "label": "Agreement with true claims",
+   "shape": "rect"
+  },
+  {
+   "id": "mat",
+   "label": "Matched effect and controls",
+   "shape": "rect"
+  }
+ ],
+ "edges": [
+  {
+   "from": "q",
+   "to": "pool"
+  },
+  {
+   "from": "pool",
+   "to": "claims"
+  },
+  {
+   "from": "claims",
+   "to": "caa"
+  },
+  {
+   "from": "claims",
+   "to": "per"
+  },
+  {
+   "from": "claims",
+   "to": "rnd"
+  },
+  {
+   "from": "caa",
+   "to": "steer"
+  },
+  {
+   "from": "per",
+   "to": "steer"
+  },
+  {
+   "from": "rnd",
+   "to": "steer"
+  },
+  {
+   "from": "steer",
+   "to": "aw"
+  },
+  {
+   "from": "steer",
+   "to": "at"
+  },
+  {
+   "from": "steer",
+   "to": "mat"
+  }
+ ],
+ "caption": "Study Workflow from Items to Measurements",
+ "out": "fig_workflow.pdf"
+}

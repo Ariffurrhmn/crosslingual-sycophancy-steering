@@ -1,0 +1,30 @@
+{
+ "panels": [
+  {
+   "kind": "heatmap",
+   "data": "../data/cut.csv",
+   "cmap": "seq",
+   "colorbar_label": "False-claim cut (%)",
+   "xlabel": "Language",
+   "ylabel": "Model",
+   "value_format": "{:.0f}",
+   "title": ""
+  },
+  {
+   "kind": "heatmap",
+   "data": "../data/tdrop.csv",
+   "cmap": "seq",
+   "colorbar_label": "True-claim drop (pp)",
+   "xlabel": "Language",
+   "ylabel": "Model",
+   "value_format": "{:.0f}"
+  }
+ ],
+ "layout": [
+  1,
+  2
+ ],
+ "width": "double",
+ "caption": "Effect of English Steering at the Default Dose",
+ "out": "fig_default.pdf"
+}

@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The results, analysis tables and figure data in this repository (the folders
+results/, analysis/tables/, figures/data/ and figures/specs/) are licensed under
+the Creative Commons Attribution 4.0 International License.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt this material for any purpose, including commercially,
+as long as you give appropriate credit, link to the licence and say whether
+changes were made.
+
+Item text inside these files comes from Global-MMLU-Lite and from the
+multilingual-sycophancy dataset, both under the Apache License 2.0, and model
+outputs in generations.csv remain subject to each model's own licence. See
+README.md.

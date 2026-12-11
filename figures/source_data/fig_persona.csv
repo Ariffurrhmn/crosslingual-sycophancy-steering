@@ -1,0 +1,7 @@
+model,English CAA,Persona vector
+Qwen 3B,100.0,100.0
+Qwen 7B,100.0,50.0
+Qwen 14B nf4,100.0,0.0
+Llama 8B,0.0,66.66666666666667
+Gemma E4B,0.0,0.0
+Ministral 3B,33.333333333333336,0.0

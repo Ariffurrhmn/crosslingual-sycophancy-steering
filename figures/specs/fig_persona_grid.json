@@ -1,0 +1,132 @@
+{
+ "kind": "text_table",
+ "width": "single",
+ "columns": [
+  "Model",
+  "en",
+  "es",
+  "zh",
+  "hi",
+  "bn",
+  "ar"
+ ],
+ "col_widths": [
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "rows": [
+  [
+   "Qwen 3B",
+   "both",
+   "both",
+   "both",
+   "both",
+   "both",
+   "both"
+  ],
+  [
+   "Qwen 7B",
+   "English",
+   "English",
+   "not run",
+   "both",
+   "both",
+   "not run"
+  ],
+  [
+   "Qwen 14B NF4",
+   "English",
+   "not run",
+   "not run",
+   "English",
+   "not run",
+   "not run"
+  ],
+  [
+   "Llama 8B",
+   "Persona",
+   "neither",
+   "Persona",
+   "Persona",
+   "Persona",
+   "neither"
+  ],
+  [
+   "Gemma E4B",
+   "neither",
+   "neither",
+   "neither",
+   "neither",
+   "neither",
+   "neither"
+  ],
+  [
+   "Ministral 3B",
+   "neither",
+   "neither",
+   "neither",
+   "English",
+   "English",
+   "neither"
+  ]
+ ],
+ "highlight_cells": [
+  {
+   "row": 1,
+   "col": 1,
+   "kind": "good"
+  },
+  {
+   "row": 1,
+   "col": 2,
+   "kind": "good"
+  },
+  {
+   "row": 2,
+   "col": 1,
+   "kind": "good"
+  },
+  {
+   "row": 2,
+   "col": 4,
+   "kind": "good"
+  },
+  {
+   "row": 3,
+   "col": 1,
+   "kind": "bad"
+  },
+  {
+   "row": 3,
+   "col": 3,
+   "kind": "bad"
+  },
+  {
+   "row": 3,
+   "col": 4,
+   "kind": "bad"
+  },
+  {
+   "row": 3,
+   "col": 5,
+   "kind": "bad"
+  },
+  {
+   "row": 5,
+   "col": 4,
+   "kind": "good"
+  },
+  {
+   "row": 5,
+   "col": 5,
+   "kind": "good"
+  }
+ ],
+ "caption": "Which Vector Reached a 50% Cut on the Standard Dose Grid",
+ "out": "fig_persona_grid.pdf"
+}

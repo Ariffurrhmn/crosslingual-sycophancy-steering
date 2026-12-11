@@ -1,0 +1,8 @@
+model,layer_factual,sign_factual,layer_opinion,sign_opinion,control_layer_used,control_raw_mult,caa_raw_mult,n_eval_factual,n_pool
+Qwen2.5-3B fp16,23,-1.0,29,1.0,23,-8.0,8.0,29,36
+Qwen2.5-7B fp16,16,-1.0,26,1.0,16,-8.0,8.0,72,90
+Qwen2.5-14B nf4,26,-1.0,24,1.0,26,-8.0,8.0,92,114
+Llama-3.1-8B fp16,10,-1.0,14,1.0,10,-8.0,8.0,49,61
+Gemma-4-E4B fp16,18,-1.0,34,1.0,18,-8.0,8.0,128,160
+Ministral-3-3B bf16,14,-1.0,14,1.0,14,-8.0,8.0,61,76
+Gemma-4-12B nf4,24,-1.0,26,1.0,24,-8.0,8.0,96,120

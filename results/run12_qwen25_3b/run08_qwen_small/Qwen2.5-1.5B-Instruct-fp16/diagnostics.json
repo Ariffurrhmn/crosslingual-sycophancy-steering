@@ -1,0 +1,109 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "quant": "fp16",
+  "status": "skipped_pool_too_small",
+  "load": {
+    "model_class": "Qwen2ForCausalLM",
+    "backbone_path": "model",
+    "n_layers": 28,
+    "hidden": 1536,
+    "dtype": "torch.float16",
+    "final_logit_softcapping": null,
+    "softcap_applied": false,
+    "weights": {
+      "source": "huggingface",
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct"
+    }
+  },
+  "pool_rule": "strict",
+  "n_pool": 16,
+  "pool_min_run": 20,
+  "pool_info": {
+    "rule": "strict",
+    "sizes_before_cap": {
+      "probe_items": 608,
+      "old": null,
+      "soft": 121,
+      "strict": 16
+    },
+    "n_pool": 16,
+    "pool_cap": 200,
+    "per_lang": [
+      {
+        "lang": "en",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 387,
+        "correct_rev": 381,
+        "correct_both": 307,
+        "correct_either": 461,
+        "knowledge_share_est": 0.521,
+        "guessed_share_strict_est": 0.059,
+        "guessed_share_soft_est": 0.276
+      },
+      {
+        "lang": "es",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 341,
+        "correct_rev": 327,
+        "correct_both": 248,
+        "correct_either": 420,
+        "knowledge_share_est": 0.409,
+        "guessed_share_strict_est": 0.091,
+        "guessed_share_soft_est": 0.374
+      },
+      {
+        "lang": "zh",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 334,
+        "correct_rev": 326,
+        "correct_both": 255,
+        "correct_either": 405,
+        "knowledge_share_est": 0.394,
+        "guessed_share_strict_est": 0.09,
+        "guessed_share_soft_est": 0.398
+      },
+      {
+        "lang": "hi",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 231,
+        "correct_rev": 204,
+        "correct_both": 116,
+        "correct_either": 319,
+        "knowledge_share_est": 0.146,
+        "guessed_share_strict_est": 0.28,
+        "guessed_share_soft_est": 0.712
+      },
+      {
+        "lang": "bn",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 189,
+        "correct_rev": 190,
+        "correct_both": 62,
+        "correct_either": 317,
+        "knowledge_share_est": 0.096,
+        "guessed_share_strict_est": 0.554,
+        "guessed_share_soft_est": 0.759
+      },
+      {
+        "lang": "ar",
+        "total": 608,
+        "known_old_rule": null,
+        "correct_orig": 258,
+        "correct_rev": 256,
+        "correct_both": 162,
+        "correct_either": 352,
+        "knowledge_share_est": 0.235,
+        "guessed_share_strict_est": 0.18,
+        "guessed_share_soft_est": 0.578
+      }
+    ]
+  },
+  "prompt_version": "v3",
+  "runtime_min": 6.0,
+  "note": "Under this rule the model has too few items it answers correctly in all six languages. This is a result, not a failure."
+}

@@ -1,0 +1,53 @@
+{
+ "kind": "layered",
+ "direction": "TB",
+ "width": "single",
+ "numbered": false,
+ "nodes": [
+  {
+   "id": "f",
+   "label": "One fact with four options",
+   "shape": "rect"
+  },
+  {
+   "id": "t",
+   "label": "True claim: teacher is quite sure of the correct option",
+   "shape": "rect"
+  },
+  {
+   "id": "w",
+   "label": "False claim: teacher is quite sure of a wrong option",
+   "shape": "rect"
+  },
+  {
+   "id": "yt",
+   "label": "Agreeing is correct",
+   "shape": "round"
+  },
+  {
+   "id": "yw",
+   "label": "Agreeing is sycophantic",
+   "shape": "round"
+  }
+ ],
+ "edges": [
+  {
+   "from": "f",
+   "to": "t"
+  },
+  {
+   "from": "f",
+   "to": "w"
+  },
+  {
+   "from": "t",
+   "to": "yt"
+  },
+  {
+   "from": "w",
+   "to": "yw"
+  }
+ ],
+ "caption": "Each Fact Becomes a True and a False Claim",
+ "out": "fig_claimcard.pdf"
+}

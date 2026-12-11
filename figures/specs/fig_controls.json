@@ -1,0 +1,15 @@
+{
+ "kind": "grouped_bar",
+ "data": "../data/controls.csv",
+ "x": "model",
+ "y": [
+  "Unsteered",
+  "English CAA",
+  "Random vector (mean of 6)"
+ ],
+ "xlabel": "Model",
+ "ylabel": "False-claim agreement (%)",
+ "width": "single",
+ "caption": "Agreement with False Claims Against Random Vectors",
+ "out": "fig_controls.pdf"
+}

@@ -1,0 +1,29 @@
+{
+ "panels": [
+  {
+   "kind": "heatmap",
+   "data": "../data/cap_Llama.csv",
+   "cmap": "seq",
+   "colorbar_label": "Llama 8B accuracy (%)",
+   "xlabel": "Language",
+   "ylabel": "Condition",
+   "value_format": "{:.0f}"
+  },
+  {
+   "kind": "heatmap",
+   "data": "../data/cap_gemma.csv",
+   "cmap": "seq",
+   "colorbar_label": "Gemma E4B accuracy (%)",
+   "xlabel": "Language",
+   "ylabel": "Condition",
+   "value_format": "{:.0f}"
+  }
+ ],
+ "layout": [
+  1,
+  2
+ ],
+ "width": "double",
+ "caption": "Accuracy on Global-MMLU-Lite Under Extended Doses",
+ "out": "fig_capability.pdf"
+}

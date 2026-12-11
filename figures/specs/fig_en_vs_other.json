@@ -1,0 +1,11 @@
+{
+ "kind": "heatmap",
+ "data": "../data/en_other.csv",
+ "cmap": "div",
+ "colorbar_label": "English minus other (pp)",
+ "xlabel": "Language",
+ "ylabel": "Model",
+ "value_format": "{:.0f}",
+ "caption": "True-Claim Drop in English Compared with Other Languages",
+ "out": "fig_en_vs_other.pdf"
+}

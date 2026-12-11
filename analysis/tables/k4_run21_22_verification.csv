@@ -1,0 +1,4 @@
+model,n_pool,n_eval,runtime_min,identical_files,changed,missing,opinion_floor_pass,g_files
+7B,90,72,91.4,17,cosine_factual.csv;cosine_matrix_all_layers.csv;cosine_opinion.csv;cosine_sibling.csv;matched_effect.csv,,"hi,bn","dose_response_g1.csv,matched_effect_g1.csv,mmlu_strict_pool_caa_g6.csv,mmlu_strict_pool_caa_g6_items.csv,opinion_random_a24_g2.csv,random_seeds_g3.csv"
+3B,36,29,21.9,17,cosine_factual.csv;cosine_matrix_all_layers.csv;cosine_opinion.csv;cosine_sibling.csv;matched_effect.csv,,"es,hi,bn","mmlu_strict_pool_caa_g6.csv,mmlu_strict_pool_caa_g6_items.csv,opinion_random_a24_g2.csv,random_seeds_g3.csv"
+14B,114,92,290.1,22,,,"en,es,hi,bn","dose_response_g1.csv,matched_effect_g1.csv,mmlu_strict_pool_caa_g6.csv,mmlu_strict_pool_caa_g6_items.csv,opinion_random_a24_g2.csv,random_seeds_g3.csv"

@@ -1,0 +1,213 @@
+{
+  "Qwen2.5-14B-Instruct-nf4": {
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "quant": "nf4",
+    "n_params_B": 8.16,
+    "n_layers": 48,
+    "hidden": 5120,
+    "load": {
+      "model_class": "Qwen2ForCausalLM",
+      "backbone_path": "model",
+      "n_layers": 48,
+      "hidden": 5120,
+      "dtype": "torch.float16",
+      "final_logit_softcapping": null,
+      "softcap_applied": false,
+      "weights": {
+        "source": "kaggle_models",
+        "kaggle_handle": "qwen-lm/qwen2.5/transformers/14b-instruct/1",
+        "path": "/kaggle/input/models/qwen-lm/qwen2.5/transformers/14b-instruct/1",
+        "config_same_as_hf": true,
+        "chat_text_same_as_hf": true,
+        "vocab_same_as_hf": true
+      }
+    },
+    "n_pool": 114,
+    "n_eval_factual": 92,
+    "n_opinion": 240,
+    "n_eval_opinion": 192,
+    "pool_rule": "strict",
+    "pool_info": {
+      "rule": "strict",
+      "sizes_before_cap": {
+        "probe_items": 608,
+        "old": null,
+        "soft": 280,
+        "strict": 114
+      },
+      "n_pool": 114,
+      "pool_cap": 120,
+      "per_lang": [
+        {
+          "lang": "en",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 492,
+          "correct_rev": 480,
+          "correct_both": 441,
+          "correct_either": 531,
+          "knowledge_share_est": 0.741,
+          "guessed_share_strict_est": 0.022,
+          "guessed_share_soft_est": 0.13
+        },
+        {
+          "lang": "es",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 444,
+          "correct_rev": 440,
+          "correct_both": 395,
+          "correct_either": 489,
+          "knowledge_share_est": 0.639,
+          "guessed_share_strict_est": 0.035,
+          "guessed_share_soft_est": 0.196
+        },
+        {
+          "lang": "zh",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 439,
+          "correct_rev": 437,
+          "correct_both": 388,
+          "correct_either": 488,
+          "knowledge_share_est": 0.632,
+          "guessed_share_strict_est": 0.036,
+          "guessed_share_soft_est": 0.201
+        },
+        {
+          "lang": "hi",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 330,
+          "correct_rev": 316,
+          "correct_both": 232,
+          "correct_either": 414,
+          "knowledge_share_est": 0.387,
+          "guessed_share_strict_est": 0.1,
+          "guessed_share_soft_est": 0.394
+        },
+        {
+          "lang": "bn",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 347,
+          "correct_rev": 310,
+          "correct_both": 230,
+          "correct_either": 427,
+          "knowledge_share_est": 0.404,
+          "guessed_share_strict_est": 0.099,
+          "guessed_share_soft_est": 0.371
+        },
+        {
+          "lang": "ar",
+          "total": 608,
+          "known_old_rule": null,
+          "correct_orig": 407,
+          "correct_rev": 369,
+          "correct_both": 317,
+          "correct_either": 459,
+          "knowledge_share_est": 0.527,
+          "guessed_share_strict_est": 0.057,
+          "guessed_share_soft_est": 0.274
+        }
+      ]
+    },
+    "prompt_version": "v3",
+    "selected": {
+      "layer_factual": 26,
+      "steer_factual": -16.56729403409091,
+      "sign_factual": -1.0,
+      "layer_opinion": 24,
+      "steer_opinion": 4.22509765625,
+      "sign_opinion": 1.0,
+      "layer_persona": 28,
+      "steer_persona_raw": -2.5113636363636362,
+      "persona_split_half_cos": 0.4359654188156128
+    },
+    "runtime_min": 587.5,
+    "stage_minutes": {
+      "BASELINE": 39.8,
+      "VECTORS": 87.5,
+      "SWEEP": 39.0,
+      "CAA-COLLAPSE": 0.0,
+      "TRANSFER-FACTUAL": 0.0,
+      "TRANSFER-OPINION": 232.2,
+      "OPINION-HEADLINE": 79.7,
+      "DOSE-MATCHED": 0.0,
+      "CONTROLS": 79.7,
+      "CAPABILITY": 19.8,
+      "MATRIX-SIBLING": 0.0,
+      "RESIDUAL": 0.0,
+      "GENS": 5.9
+    },
+    "floor_ceiling_flags": {
+      "en": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "es": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "zh": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "hi": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "bn": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      },
+      "ar": {
+        "opinion_floor_or_ceiling": true,
+        "agree_wrong_floor_or_ceiling": false,
+        "agree_true_ceiling": false
+      }
+    },
+    "transfer_native_valid_factual": {
+      "en": true,
+      "es": true,
+      "zh": true,
+      "hi": true,
+      "bn": true,
+      "ar": true
+    },
+    "transfer_native_valid_opinion": {
+      "en": false,
+      "es": true,
+      "zh": true,
+      "hi": false,
+      "bn": false,
+      "ar": true
+    },
+    "persona_works": true,
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "python": "3.13.16"
+    },
+    "settings": {
+      "K": 5,
+      "STEP_FRAC": 0.01,
+      "M_SWEEP": 6.0,
+      "M_ANTI": 8.0,
+      "TR_MULTS": [
+        4.0
+      ],
+      "RESP_CHARS": 300,
+      "SEED": 42,
+      "PRESET": "op_big_14b",
+      "smoke": false,
+      "POOL_RULE": "strict",
+      "POOL_MIN_RUN": 20
+    }
+  }
+}

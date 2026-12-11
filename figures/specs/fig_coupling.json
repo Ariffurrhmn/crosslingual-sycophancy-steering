@@ -1,0 +1,20 @@
+{
+ "kind": "scatter",
+ "data": "../data/coupling.csv",
+ "x": "cut",
+ "y": "drop",
+ "group": "model",
+ "xlim": [
+  0,
+  102
+ ],
+ "ylim": [
+  0,
+  102
+ ],
+ "xlabel": "False-claim cut (%)",
+ "ylabel": "True-claim drop (pp)",
+ "width": "single",
+ "caption": "False-Claim Cut Against True-Claim Drop",
+ "out": "fig_coupling.pdf"
+}

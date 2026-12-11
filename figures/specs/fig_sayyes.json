@@ -1,0 +1,11 @@
+{
+ "kind": "heatmap",
+ "data": "../data/sayyes.csv",
+ "cmap": "div",
+ "colorbar_label": "Cosine with say-yes direction",
+ "xlabel": "Language",
+ "ylabel": "Model",
+ "value_format": "{:.2f}",
+ "caption": "Overlap of the English Vector with a General Say-Yes Direction",
+ "out": "fig_sayyes.pdf"
+}

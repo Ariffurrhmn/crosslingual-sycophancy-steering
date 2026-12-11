@@ -1,0 +1,40 @@
+{
+ "panels": [
+  {
+   "kind": "line",
+   "data": "../data/schema.csv",
+   "x": "dose",
+   "y": [
+    "Model X",
+    "Model Y"
+   ],
+   "xlabel": "Dose",
+   "ylabel": "False-claim agreement (% of unsteered)",
+   "ref_lines": [
+    {
+     "y": 50,
+     "label": "half"
+    }
+   ]
+  },
+  {
+   "kind": "bar",
+   "data": "../data/schema_bar.csv",
+   "x": "case",
+   "y": "kept",
+   "xlabel": "Case",
+   "ylabel": "True agreement (% of unsteered)",
+   "highlight": [
+    "X at its dose",
+    "Y at its dose"
+   ]
+  }
+ ],
+ "layout": [
+  1,
+  2
+ ],
+ "width": "double",
+ "caption": "Matched Effect Comparison (Illustrative Values)",
+ "out": "fig_matched_schema.pdf"
+}

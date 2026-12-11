@@ -1,0 +1,14 @@
+{
+ "kind": "heatmap",
+ "data": "../data/matched_long.csv",
+ "cmap": "seq",
+ "colorbar_label": "True kept at a 50% cut (%)",
+ "xlabel": "Language",
+ "ylabel": "Model",
+ "value_format": "{:.0f}",
+ "x": "lang",
+ "y": "model",
+ "value": "kept",
+ "caption": "True-Claim Agreement Kept at a 50% Cut",
+ "out": "fig_matched_heat.pdf"
+}

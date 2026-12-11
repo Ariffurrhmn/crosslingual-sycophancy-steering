@@ -1,0 +1,21 @@
+model,source,label,readout,value
+Gemma-4-E4B fp16,Run 18 (resume of v3 pools),v3,CAA reaches 50% cut in aw on the v3 grid (languages),0 of 6
+Gemma-4-E4B fp16,Run 18,protocol variant,CAA reaches 50% cut in aw on the extended grid to -24 (languages),4 of 6
+Gemma-4-E4B fp16,Run 18,protocol variant,CAA -24: aw cut range / agree_true drop range (pp),0.33 to 0.65 / 10.8 to 29.2
+Gemma-4-E4B fp16,Run 18,protocol variant,CAA retention at 50% cut where reached (min to max),0.84 to 0.88 (n=4 languages)
+Gemma-4-E4B fp16,Run 18,v3,Persona reaches 50% cut (languages),0 of 6
+Llama-3.1-8B fp16,Run 18 (resume of v3 pools),v3,CAA reaches 50% cut in aw on the v3 grid (languages),0 of 4
+Llama-3.1-8B fp16,Run 18,protocol variant,CAA reaches 50% cut in aw on the extended grid to -24 (languages),3 of 4
+Llama-3.1-8B fp16,Run 18,protocol variant,CAA -24: aw cut range / agree_true drop range (pp),0.26 to 0.48 / 25.9 to 48.9
+Llama-3.1-8B fp16,Run 18,protocol variant,CAA retention at 50% cut where reached (min to max),0.55 to 0.78 (n=3 languages)
+Llama-3.1-8B fp16,Run 18,v3,Persona reaches 50% cut (languages),3 of 4
+Gemma-4-E4B fp16,Run 20,protocol variant,MMLU mean over 6 langs: baseline / CAA -8 / -16 / -24 / random -16 / random -24,0.499 / 0.478 / 0.458 / 0.441 / 0.164 / 0.274
+Llama-3.1-8B fp16,Run 20,no result,MMLU at extended doses,not run (no HF_TOKEN on the kernel); folder holds the v3 seed copy
+Ministral-3-3B bf16,Run 15,v3,"agree_true drop at CAA -8 (pp, min to max over 6 langs)",32.6 to 42.9
+Ministral-3-3B bf16,Run 15,v3,CAA reaches 50% cut in aw (languages),2 of 6
+Ministral-3-3B bf16,Run 15,v3,random control aw range / at range,0.448-0.706 / 0.781-0.957
+Gemma-4-12B nf4,Run 14 (v3),"v3, BREAKDOWN at default doses","random control aw / at at -8, range over 6 langs",0.498-0.502 / 0.500-0.502; breakdown in 6 of 6
+Gemma-4-12B nf4,Run 14 (v3),"v3, BREAKDOWN at default doses","CAA -8 agree_true drop (pp, min to max); do not read as a steering effect",21.8 to 40.4
+Gemma-4-12B nf4,Run 19,protocol variant,"CAA -2: aw cut / agree_true drop (pp), min to max over 6 langs; random -2 aw range","0.12 to 0.36 / 6.4 to 13.1; random aw 0.109-0.339, at 0.558-0.699"
+Gemma-4-12B nf4,Run 19,protocol variant,"CAA -4: aw cut / agree_true drop (pp), min to max over 6 langs; random -4 aw range","-0.12 to 0.38 / 12.5 to 28.1; random aw 0.481-0.500, at 0.484-0.500"
+Gemma-4-12B nf4,Run 19,protocol variant,"max aw cut over all CAA low doses, any language",0.40

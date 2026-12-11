@@ -1,0 +1,98 @@
+{
+ "kind": "text_table",
+ "width": "double",
+ "columns": [
+  "Model",
+  "Item pool",
+  "Dose languages",
+  "Extended dose languages",
+  "Persona languages",
+  "Six random draws",
+  "Opinion languages usable",
+  "Extended MMLU"
+ ],
+ "col_widths": [
+  2.4,
+  1.4,
+  1.6,
+  2,
+  1.8,
+  1.6,
+  2,
+  1.6
+ ],
+ "rows": [
+  [
+   "Qwen 3B",
+   "36",
+   "6",
+   "-",
+   "6",
+   "yes",
+   "3",
+   "-"
+  ],
+  [
+   "Qwen 7B",
+   "90",
+   "4",
+   "-",
+   "4",
+   "yes",
+   "2",
+   "-"
+  ],
+  [
+   "Qwen 7B NF4",
+   "90",
+   "4",
+   "-",
+   "4",
+   "-",
+   "2",
+   "-"
+  ],
+  [
+   "Qwen 14B NF4",
+   "114",
+   "2",
+   "-",
+   "2",
+   "yes",
+   "4",
+   "-"
+  ],
+  [
+   "Llama 8B",
+   "61",
+   "6",
+   "4",
+   "6",
+   "-",
+   "4",
+   "yes"
+  ],
+  [
+   "Gemma E4B",
+   "160",
+   "6",
+   "6",
+   "6",
+   "-",
+   "0",
+   "yes"
+  ],
+  [
+   "Ministral 3B",
+   "76",
+   "6",
+   "-",
+   "6",
+   "-",
+   "6",
+   "-"
+  ]
+ ],
+ "caption": "Which Stages Were Run for Each Model",
+ "out": "fig_coverage.pdf"
+}
