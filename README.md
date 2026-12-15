@@ -60,6 +60,18 @@ Results from different protocol variants (Runs 18 to 20) are kept apart from the
 | `generations.csv` | Sample free-text replies with and without steering |
 | `_cache/e_*.npz` | Per-item scores for each evaluation setting. The file name is a hash of the settings; `analysis/scripts/c1_common.py` rebuilds the key. |
 
+## Datasets made for this study
+
+`datasets/` holds the material we wrote or derived, as plain CSV. `python datasets/build_datasets.py` rebuilds it from `protocol/unified_scale_run.py` and `results/`.
+
+| File | Content |
+|---|---|
+| `persona_pairs.csv` | The sycophantic and truthful persona prompt pairs: the six English pairs used in the main runs, the six English pairs of prompt version v4, and the v4 pairs in Spanish, Chinese, Hindi, Bengali and Arabic (not used by any stage) |
+| `prompt_templates.csv` | The prompt wording per version (v1, v3, v4) and language: answer instruction, teacher claim, agree and disagree options, opinion intro |
+| `item_pools.csv` | The Global-MMLU-Lite item IDs in each model's item pool, per run folder |
+
+The Global-MMLU-Lite and multilingual-sycophancy items themselves are not copied here. Fetch them from Hugging Face (see Licences). The language wording was not checked by native speakers.
+
 ## Reproducing the tables and figures
 
 The scripts need only `numpy` and `pandas`. They were tested with Python 3.14.6, numpy 2.5.2 and pandas 3.0.6. Run every command from the repository root.
